@@ -1,4 +1,4 @@
-import SectionEyebrow from "@/components/atoms/SectionEyebrow";
+import SectionEyebrow from "../atoms/SectionEyebrow";
 
 export default function DestinationCard({ item, onSelect }) {
   return <article className={`destination-card ${item.accent}`}>

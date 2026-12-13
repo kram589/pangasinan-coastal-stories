@@ -1,4 +1,4 @@
-import BrandMark from "@/components/atoms/BrandMark";
+import BrandMark from "../atoms/BrandMark";
 
 export default function SiteHeader() {
   return <header className="site-header">
