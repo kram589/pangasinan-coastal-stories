@@ -1,12 +1,14 @@
- "use client";
+"use client";
 
 import { useMemo, useState } from "react";
-import { destinations } from "@/data/destinations";
-import SiteHeader from "@/components/organisms/SiteHeader";
-import SectionEyebrow from "@/components/atoms/SectionEyebrow";
-import DestinationCard from "@/components/molecules/DestinationCard";
-import FilterBar from "@/components/molecules/FilterBar";
-import DestinationDetail from "@/components/organisms/DestinationDetail";
+
+import { destinations } from "../../data/destinations";
+
+import SiteHeader from "./SiteHeader";
+import SectionEyebrow from "../atoms/SectionEyebrow";
+import DestinationCard from "../molecules/DestinationCard";
+import FilterBar from "../molecules/FilterBar";
+import DestinationDetail from "./DestinationDetail";
 
 export default function HomePage() {
   const [query, setQuery] = useState("");
