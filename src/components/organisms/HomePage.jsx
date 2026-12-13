@@ -30,7 +30,7 @@ export default function HomePage() {
         <div className="hero-index"><strong>01 — 03</strong><span>CURATED PLACES / 2026</span></div>
       </div>
       <div className="hero-art">
-        <img src="/images/hero-coast.svg" alt="Illustration of a tropical Pangasinan coastline" />
+        <img src="pangasinan-coastal-stories/images/hero-coast.jpg" alt="Illustration of a tropical Pangasinan coastline" />
         <div className="hero-stamp"><span>THE</span><strong>WEST<br/>COAST</strong><small>PHILIPPINES</small></div>
         <p className="art-caption">A little farther<br/>is a lot more.</p>
       </div>
